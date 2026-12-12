@@ -250,3 +250,4 @@ int detect_entropy_burst(const char *dir, double threshold,
 
     return recent >= min_jumps ? 1 : 0;
 }
+
